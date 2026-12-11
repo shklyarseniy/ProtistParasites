@@ -35,7 +35,7 @@ who identified his material as Sphaerita endogena Dangeard.
 Bernd Laber in his article (2013) mentions biflagellate zoospores of the similar parasite. Oomycotan parasite?
 
 ## Related literature
-- Laber, B. (2013). Parasiten der Augenflagellaten Euglena und Trachelomonas. Mikrokosmos, 102(3): 172–179. (https://www.zobodat.at/pdf/Mikrokosmos_102_3_0001.pdf)
-- Kreutz, M. (2001). Ein neuartiger Parasit von Euglena acus. Mikrokosmos, 90: 29–32. (https://www.zobodat.at/pdf/Mikrokosmos_90_1_0001.pdf)
-- Kreutz, M. & Foissner, W. (2006). The Sphagnum ponds of Simmelried in Germany: A biodiversity hot-spot for microscopic organisms. Protozoological Monographs, 3: 1–267. (https://www.wfoissner.at/data_prot/Kreutz_Foissner_2006_1-267.pdf)
+- Laber, B. (2013). Parasiten der Augenflagellaten _Euglena_ und _Trachelomonas_. Mikrokosmos, 102(3): 172–179. (https://www.zobodat.at/pdf/Mikrokosmos_102_3_0001.pdf)
+- Kreutz, M. (2001). Ein neuartiger Parasit von _Euglena acus_. Mikrokosmos, 90: 29–32. (https://www.zobodat.at/pdf/Mikrokosmos_90_1_0001.pdf)
+- Kreutz, M. & Foissner, W. (2006). The _Sphagnum_ ponds of Simmelried in Germany: A biodiversity hot-spot for microscopic organisms. Protozoological Monographs, 3: 1–267. (https://www.wfoissner.at/data_prot/Kreutz_Foissner_2006_1-267.pdf)
 - Serbinow, J. L. (1907). Organisation und Entwicklungsgeschichte einiger Chytridineen-Pilze.Scripta Botanica Horti Universitatis Petropolitanae, 24: 1–173. (In Russian, with German summary). (https://search.rsl.ru/ru/record/01003744168)
