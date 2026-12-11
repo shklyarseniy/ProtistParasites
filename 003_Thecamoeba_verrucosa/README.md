@@ -11,7 +11,7 @@
 ## Sources
 
 - Original webpage: http://penard.de/Explorer/Parasites/
-- Archived webpage: https://web.archive.org/web/20260416115306/http://penard.de/Explorer/Parasites/
+- Archived webpage (11 DEC 2026): https://web.archive.org/web/20260416115306/http://penard.de/Explorer/Parasites/
 
 ## Notes
 
