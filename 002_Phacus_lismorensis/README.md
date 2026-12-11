@@ -34,7 +34,7 @@ His observations were based on samples collected in July 1901 from a pond on Yel
 He identified the parasites as _Sphaerita endogena_ Dangeard.
 
 Interestingly, Laber (2013) reported the formation of biflagellate zoospores in morphologically similar parasites.
-Could these parasites be related to oomycetes? Sphaerita endogena in MycoBank is listed as Oomycota. I do not know the source of this identification.
+Could these parasites be related to oomycetes? _Sphaerita endogena_ in MycoBank is listed as Oomycota. I do not know the source of this identification.
 
 ## Related literature
 - Laber, B. (2013). Parasiten der Augenflagellaten _Euglena_ und _Trachelomonas_. Mikrokosmos, 102(3): 172–179. (https://www.zobodat.at/pdf/Mikrokosmos_102_3_0001.pdf)
