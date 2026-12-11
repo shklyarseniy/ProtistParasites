@@ -1,6 +1,6 @@
 # _Thecamoeba verrucosa_ — putative intranuclear parasite
 
-- **Host:** _Thecamoeba verrucosa_ sensu Mesentsev (2025), tentative identification; Thecamoebida; Discosea; Amoebozoa
+- **Host:** _Thecamoeba verrucosa_ sensu Mesentsev (2025); Thecamoebida; Discosea; Amoebozoa
 - **Parasite:** Unidentified
 - **Localization:** Intranuclear
 - **Observer:** Not specified
