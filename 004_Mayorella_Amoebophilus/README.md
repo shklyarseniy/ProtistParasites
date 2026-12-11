@@ -30,7 +30,7 @@ _Mayorella_ documented outside the scientific literature.
 ### Notes
 
 - Drechsler, C. (1959). Several Zoopagaceae subsisting on a nematode and on some terricolous amoebae. Mycologia, 51(6): 787–823.
-- Barron, G. L. (1983). A new Amoebophilus (Zygomycetes) ectoparasitic on amoebae. Canadian Journal of Botany, 61: 3091–3094.
-- Mrva, M. (2008). Infection of Mayorella penardi (Gymnamoebia) in oak-hornbeam forest soil by the ectoparasitic fungus Amoebophilus simplex (Zygomycota). European Journal of Soil Biology, 44: 80–83.
-- Mrva, M. (2011). Mayorella vespertiloides Page, 1983 (Amoebozoa)—a new host for the ectoparasitic fungus Amoebophilus simplex (Zygomycota). Biologia, 66: 645–647.
+- Barron, G. L. (1983). A new _Amoebophilus_ (Zygomycetes) ectoparasitic on amoebae. Canadian Journal of Botany, 61: 3091–3094.
+- Mrva, M. (2008). Infection of _Mayorella penardi_ (Gymnamoebia) in oak-hornbeam forest soil by the ectoparasitic fungus _Amoebophilus simplex_ (Zygomycota). European Journal of Soil Biology, 44: 80–83.
+- Mrva, M. (2011). _Mayorella vespertiloides_ Page, 1983 (Amoebozoa)—a new host for the ectoparasitic fungus _Amoebophilus simplex_ (Zygomycota). Biologia, 66: 645–647.
 - Dangeard, P. A. (1910). Études sur le développement des organismes inférieurs. I. Les Amibes. Le Botaniste, 11: 4–57.
