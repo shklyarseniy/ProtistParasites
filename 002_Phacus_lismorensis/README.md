@@ -29,14 +29,15 @@ The parasite appears morphologically similar to the intracellular parasites of _
 Notably, Laber also suggested that representatives of the genus _Phacus_ might serve as hosts for these parasites,
 referring to the observations of Kreutz and Foissner (2006).
 
-Similar intracellular parasites of euglenids were documented more than a century ago by Ivan L'vovitch Serbinow (1907)
-in the samples, collected in the "blooming" pond of Yelagin Island in Saint Petersburg (JUL 1901).
+Similar intracellular parasites of euglenids were documented more than a century ago by Ivan Lvovich Serbinow in his master's dissertation (1907).
+His observations were based on samples collected in July 1901 from a pond on Yelagin Island in Saint Petersburg, Russia, experiencing a bloom of euglenids.
 He identified the parasites as _Sphaerita endogena_ Dangeard.
 
-Bernd Laber in his article (2013) mentions biflagellate zoospores of the similar parasite. Oomycotan parasite?
+Interestingly, Laber (2013) reported the formation of biflagellate zoospores in morphologically similar parasites.
+Could these parasites be related to oomycetes? Sphaerita endogena in MycoBank is listed as Oomycota. I do not know the source of this identification.
 
 ## Related literature
 - Laber, B. (2013). Parasiten der Augenflagellaten _Euglena_ und _Trachelomonas_. Mikrokosmos, 102(3): 172–179. (https://www.zobodat.at/pdf/Mikrokosmos_102_3_0001.pdf)
 - Kreutz, M. (2001). Ein neuartiger Parasit von _Euglena acus_. Mikrokosmos, 90: 29–32. (https://www.zobodat.at/pdf/Mikrokosmos_90_1_0001.pdf)
 - Kreutz, M. & Foissner, W. (2006). The _Sphagnum_ ponds of Simmelried in Germany: A biodiversity hot-spot for microscopic organisms. Protozoological Monographs, 3: 1–267. (https://www.wfoissner.at/data_prot/Kreutz_Foissner_2006_1-267.pdf)
-- Сербинов, И. Л. (1907). Организация и развитие некоторых грибов Chytridineae Schroeter (In Russian, with German summary). (https://search.rsl.ru/ru/record/01003744168)
+- Сербинов, И. Л. (1907). Организация и развитие некоторых грибов Chytridineae Schroeter. Ботанические записки, издаваемые при Ботаническом саде Санкт-Петербургского университета, 24: 1–173. (In Russian, with German summary). (https://search.rsl.ru/ru/record/01003744168)
