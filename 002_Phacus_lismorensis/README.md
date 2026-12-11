@@ -1,4 +1,4 @@
-## Phacus lismorensis and its intracellular parasite
+# _Phacus lismorensis_ and its intracellular parasite
 
 - **Host:** _Phacus lismorensis_; Euglenida; Euglenozoa; Discoba
 - **Parasite:** Unidentified
