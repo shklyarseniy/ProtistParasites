@@ -30,7 +30,7 @@ Notably, Laber also suggested that representatives of the genus _Phacus_ might s
 referring to the observations of Kreutz and Foissner (2006).
 
 Similar intracellular parasites of euglenids were documented more than a century ago by Ivan L'vovitch Serbinow (1907)
-in the samples, collected in the "blooming" pond of Elagin Island in Saint Petersburg (JUL 1901).
+in the samples, collected in the "blooming" pond of Yelagin Island in Saint Petersburg (JUL 1901).
 He identified the parasites as _Sphaerita endogena_ Dangeard.
 
 Bernd Laber in his article (2013) mentions biflagellate zoospores of the similar parasite. Oomycotan parasite?
