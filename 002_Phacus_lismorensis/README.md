@@ -11,7 +11,7 @@
 ## Sources
 
 - Original webpage: https://realmicrolife.com/phacus-lismorensis/
-- Archived webpage: https://web.archive.org/web/20261211151313/https://realmicrolife.com/phacus-lismorensis/
+- Archived webpage (11 DEC 2026): https://web.archive.org/web/20261211151313/https://realmicrolife.com/phacus-lismorensis/
 
 ## Notes
 
