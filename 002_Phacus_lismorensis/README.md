@@ -25,12 +25,12 @@ At advanced stages of infection, the paramylon granules of the host were reporte
 The original observer interpreted the organism as a parasitic fungus.
 Its taxonomic affinities remain unresolved, and its complete developmental cycle has not been documented.
 
-The parasite appears morphologically similar to the intracellular parasites of Euglena and Trachelomonas documented by Laber (2013).
-Notably, Laber also suggested that representatives of the genus Phacus might serve as hosts for these parasites,
+The parasite appears morphologically similar to the intracellular parasites of _Euglena_ and _Trachelomonas_ documented by Laber (2013).
+Notably, Laber also suggested that representatives of the genus _Phacus_ might serve as hosts for these parasites,
 referring to the observations of Kreutz and Foissner (2006).
 
-Similar intracellular parasites of euglenids were documented more than a century ago by Serbinow (1907),
-who identified his material as Sphaerita endogena Dangeard.
+Similar intracellular parasites of euglenids were documented more than a century ago by Ivan L'vovitch Serbinow (1907),
+who identified his material as _Sphaerita endogena_ Dangeard.
 
 Bernd Laber in his article (2013) mentions biflagellate zoospores of the similar parasite. Oomycotan parasite?
 
@@ -38,4 +38,4 @@ Bernd Laber in his article (2013) mentions biflagellate zoospores of the similar
 - Laber, B. (2013). Parasiten der Augenflagellaten _Euglena_ und _Trachelomonas_. Mikrokosmos, 102(3): 172–179. (https://www.zobodat.at/pdf/Mikrokosmos_102_3_0001.pdf)
 - Kreutz, M. (2001). Ein neuartiger Parasit von _Euglena acus_. Mikrokosmos, 90: 29–32. (https://www.zobodat.at/pdf/Mikrokosmos_90_1_0001.pdf)
 - Kreutz, M. & Foissner, W. (2006). The _Sphagnum_ ponds of Simmelried in Germany: A biodiversity hot-spot for microscopic organisms. Protozoological Monographs, 3: 1–267. (https://www.wfoissner.at/data_prot/Kreutz_Foissner_2006_1-267.pdf)
-- Serbinow, J. L. (1907). Organisation und Entwicklungsgeschichte einiger Chytridineen-Pilze.Scripta Botanica Horti Universitatis Petropolitanae, 24: 1–173. (In Russian, with German summary). (https://search.rsl.ru/ru/record/01003744168)
+- Сербинов, И. Л. (1907). Организация и развитие некоторых грибов Chytridineae Schroeter (In Russian, with German summary). (https://search.rsl.ru/ru/record/01003744168)
