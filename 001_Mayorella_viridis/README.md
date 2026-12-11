@@ -1,6 +1,6 @@
 # Intranuclear parasite of _Mayorella viridis_.
 
-- **Host:** *_Mayorella viridis_*
+- **Host:** _Mayorella viridis_; Dermamoebida; Discosea; Amoebozoa
 - **Parasite:** Unidentified
 - **Localization:** Probably intranuclear
 - **Observer:** Martin Kreutz
