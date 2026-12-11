@@ -39,4 +39,4 @@ as it differs from the pattern typically observed in amoebae infected with _Nucl
 
 ## Related literature
 
-- Mesentsev, Y. S. (2025). The genus Thecamoeba (Amoebozoa; Discosea; Thecamoebida): diversity and systematics of “amoebae with a pellicle”. _Protistology_, 19(2): 71–101. (https://www.zin.ru/journals/protistology/num19_2/Mesentsev1_protistology_19-2.pdf)
+- Mesentsev, Y. S. (2025). The genus _Thecamoeba_ (Amoebozoa; Discosea; Thecamoebida): diversity and systematics of “amoebae with a pellicle”. _Protistology_, 19(2): 71–101. (https://www.zin.ru/journals/protistology/num19_2/Mesentsev1_protistology_19-2.pdf)
