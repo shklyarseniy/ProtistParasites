@@ -29,8 +29,9 @@ The parasite appears morphologically similar to the intracellular parasites of _
 Notably, Laber also suggested that representatives of the genus _Phacus_ might serve as hosts for these parasites,
 referring to the observations of Kreutz and Foissner (2006).
 
-Similar intracellular parasites of euglenids were documented more than a century ago by Ivan L'vovitch Serbinow (1907),
-who identified his material as _Sphaerita endogena_ Dangeard.
+Similar intracellular parasites of euglenids were documented more than a century ago by Ivan L'vovitch Serbinow (1907)
+in the samples, collected in the "blooming" pond of Elagin Island in Saint Petersburg (JUL 1901).
+He identified the parasites as _Sphaerita endogena_ Dangeard.
 
 Bernd Laber in his article (2013) mentions biflagellate zoospores of the similar parasite. Oomycotan parasite?
 
