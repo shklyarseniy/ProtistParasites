@@ -9,8 +9,6 @@
 - **Observation date:** February 2007
 - **Source:** Fokin et al. (2014)
 
-## Sources
-
 - Fokin, S. I., Schrallhammer, M., Chiellini, C., Verni, F. & Petroni, G. (2014). Free-living ciliates as potential reservoirs for eukaryotic parasites: occurrence of a trypanosomatid in the macronucleus of _Euplotes encysticus_. _Parasites & Vectors_, 7: 203. (https://doi.org/10.1186/1756-3305-7-203)
 
 ## Notes
