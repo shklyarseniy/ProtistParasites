@@ -3,7 +3,6 @@
 - **Host:** _Euplotes encysticus_; Euplotida; Ciliophora; Alveolata
 - **Parasite:** _Herpetomonas_ sp.; Trypanosomatidae; Kinetoplastida; Euglenozoa; Discoba
 - **Localization:** Predominantly intramacronuclear; occasionally in cytoplasmic vacuoles
-- **Observer:** Sergei I. Fokin
 - **Locality:** Freshwater pond near the Yamuna River, New Delhi, India
 - **Habitat:** Heavily eutrophicated freshwater pond
 - **Observation date:** February 2007
